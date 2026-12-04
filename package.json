@@ -1,0 +1,17 @@
+12.02 15:12
+
+{
+  "name": "scott-bot-pro-max",
+  "version": "2.0.0",
+  "description": "ALLY SCOTT VIPER SEC-BOT with private read-only chat dashboard",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "express": "^4.21.2",
+    "pino": "^9.6.0"
+  }
+}
+
